@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.7.5 - Banner de Consentimiento RGPD</title>
+  <link rel="stylesheet" href="../../3.1. OBJETOS PREDEFINIDOS DEL LENGUAJE/estilos.css">
+  <style>
+    .banner-rgpd {
+      position: fixed;
+      left: 20px;
+      right: 20px;
+      bottom: 20px;
+      background: #181825;
+      border: 2px solid #89b4fa;
+      border-radius: 8px;
+      padding: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+    .banner-acciones {
+      display: flex;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>Privacidad y Cookies (RGPD)</h1>
+    <p id="estadoCookie" class="salida">Comprobando consentimiento...</p>
+    <button type="button" id="btnRestablecer">Restablecer Consentimiento</button>
+  </main>
+
+  <aside id="bannerRgpd" class="banner-rgpd" aria-label="Aviso de cookies">
+    <p>Utilizamos cookies para analizar el uso del portal. ¿Aceptas la política de cookies?</p>
+    <div class="banner-acciones">
+      <button type="button" id="btnAceptar">Aceptar Todas</button>
+      <button type="button" id="btnRechazar">Rechazar</button>
+    </div>
+  </aside>
+
+  <script src="banner_cookies.js"></script>
+</body>
+</html>

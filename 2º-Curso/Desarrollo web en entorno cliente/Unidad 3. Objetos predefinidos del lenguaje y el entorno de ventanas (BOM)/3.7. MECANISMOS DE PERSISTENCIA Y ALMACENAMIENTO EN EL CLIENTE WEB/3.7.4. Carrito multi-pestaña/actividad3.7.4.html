@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.7.4 - Carrito multi-pestaña</title>
+  <link rel="stylesheet" href="../../3.1. OBJETOS PREDEFINIDOS DEL LENGUAJE/estilos.css">
+  <style>
+    .controles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      background: #181825;
+    }
+    th, td {
+      padding: 8px 10px;
+      border: 1px solid #45475a;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>Tienda de componentes — Carrito reactivo</h1>
+
+    <div class="controles">
+      <button type="button" class="btn-producto" data-id="101" data-nombre="Cable Cat 6A" data-precio="4.50">
+        + Cable Cat 6A (4,50 €)
+      </button>
+      <button type="button" class="btn-producto" data-id="102" data-nombre="Switch 8 puertos" data-precio="24.90">
+        + Switch 8 puertos (24,90 €)
+      </button>
+      <button type="button" class="btn-producto" data-id="103" data-nombre="Conector RJ45 (pack 10)" data-precio="3.20">
+        + Conector RJ45 (3,20 €)
+      </button>
+      <button type="button" id="btnVaciar">Vaciar carrito</button>
+    </div>
+
+    <dl class="resultados">
+      <dt>Artículos en carrito</dt>
+      <dd id="totalArticulos">0</dd>
+      <dt>Importe total</dt>
+      <dd id="importeTotal">0.00 €</dd>
+    </dl>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Producto</th>
+          <th>Precio</th>
+        </tr>
+      </thead>
+      <tbody id="cuerpoCarrito"></tbody>
+    </table>
+  </main>
+
+  <script src="actividad3.7.4.js"></script>
+</body>
+</html>

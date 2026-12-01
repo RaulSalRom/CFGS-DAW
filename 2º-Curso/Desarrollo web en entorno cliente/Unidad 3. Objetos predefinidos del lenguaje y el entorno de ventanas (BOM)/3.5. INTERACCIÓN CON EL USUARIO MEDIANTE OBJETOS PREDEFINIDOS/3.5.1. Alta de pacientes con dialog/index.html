@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.5.1 - Alta de pacientes con dialog</title>
+  <link rel="stylesheet" href="../../3.1. OBJETOS PREDEFINIDOS DEL LENGUAJE/estilos.css">
+  <style>
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+      background: #181825;
+    }
+    th, td {
+      padding: 8px 10px;
+      border: 1px solid #45475a;
+      text-align: left;
+    }
+    dialog {
+      background: #313244;
+      color: #cdd6f4;
+      border: 1px solid #89b4fa;
+      border-radius: 8px;
+      padding: 20px;
+      width: min(440px, 90vw);
+    }
+    dialog::backdrop {
+      background: rgba(17, 17, 27, 0.75);
+    }
+    select, input[type="date"] {
+      width: 95%;
+      padding: 8px;
+      background: #181825;
+      border: 1px solid #585b70;
+      color: #fab387;
+      font-size: 14px;
+    }
+    .acciones-modal {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 16px;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>Gestión de citas médicas</h1>
+    <button type="button" id="btn-abrir-modal">Nueva cita</button>
+    <p id="estado-aviso" class="mensaje" role="status" aria-live="polite"></p>
+
+    <table id="tabla-pacientes">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nombre completo</th>
+          <th>Especialidad</th>
+          <th>Fecha</th>
+        </tr>
+      </thead>
+      <tbody id="cuerpo-tabla"></tbody>
+    </table>
+  </main>
+
+  <dialog id="modal-paciente">
+    <h2>Registrar cita de paciente</h2>
+    <form method="dialog" id="form-paciente">
+      <div class="campo">
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" required>
+      </div>
+
+      <div class="campo">
+        <label for="especialidad">Especialidad:</label>
+        <select id="especialidad" name="especialidad" required>
+          <option value="Cardiología">Cardiología</option>
+          <option value="Dermatología">Dermatología</option>
+          <option value="Traumatología">Traumatología</option>
+          <option value="Pediatría">Pediatría</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="fecha">Fecha de cita:</label>
+        <input type="date" id="fecha" name="fecha" required>
+      </div>
+
+      <div class="acciones-modal">
+        <button type="button" id="btn-cancelar">Cancelar</button>
+        <button type="submit">Guardar cita</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.7.1 - Utilidades de cookies</title>
+  <link rel="stylesheet" href="../../3.1. OBJETOS PREDEFINIDOS DEL LENGUAJE/estilos.css">
+  <style>
+    .controles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>Gestión modular de cookies (<code>alumnoActual</code>)</h1>
+
+    <div class="campo">
+      <label for="nombreAlumno">Valor para la cookie <code>alumnoActual</code>:</label>
+      <input type="text" id="nombreAlumno" placeholder="Ej.: Lucía Fernández">
+    </div>
+
+    <div class="controles">
+      <button type="button" id="btnGuardar">Guardar cookie (7 días)</button>
+      <button type="button" id="btnLeer">Leer cookie</button>
+      <button type="button" id="btnBorrar">Borrar cookie</button>
+    </div>
+
+    <output id="salida" class="salida">Pulsa un botón para probar.</output>
+  </main>
+
+  <script src="utilidades-cookies.js"></script>
+  <script src="actividad3.7.1.js"></script>
+</body>
+</html>

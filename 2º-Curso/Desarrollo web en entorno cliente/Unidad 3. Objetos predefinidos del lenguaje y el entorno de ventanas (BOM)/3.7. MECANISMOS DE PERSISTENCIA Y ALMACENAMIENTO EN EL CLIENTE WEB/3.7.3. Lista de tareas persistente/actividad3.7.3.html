@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.7.3 - Lista de tareas persistente</title>
+  <link rel="stylesheet" href="../../3.1. OBJETOS PREDEFINIDOS DEL LENGUAJE/estilos.css">
+  <style>
+    .controles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0;
+    }
+    ul {
+      padding-left: 20px;
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>Lista de Tareas Pendientes de Clase</h1>
+
+    <div class="campo">
+      <label for="inputTarea">Nueva tarea:</label>
+      <input type="text" id="inputTarea" placeholder="Ej.: Estudiar BOM">
+    </div>
+
+    <div class="controles">
+      <button type="button" id="btnAgregar">Añadir tarea</button>
+      <button type="button" id="btnLimpiar">Limpiar Todo</button>
+    </div>
+
+    <ul id="listaTareas"></ul>
+  </main>
+
+  <script src="actividad3.7.3.js"></script>
+</body>
+</html>

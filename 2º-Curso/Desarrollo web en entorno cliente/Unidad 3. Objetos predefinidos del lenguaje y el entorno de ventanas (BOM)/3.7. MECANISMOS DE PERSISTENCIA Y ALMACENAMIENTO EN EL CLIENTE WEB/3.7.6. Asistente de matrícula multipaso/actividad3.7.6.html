@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.7.6 - Asistente de matrícula multipaso</title>
+  <link rel="stylesheet" href="../../3.1. OBJETOS PREDEFINIDOS DEL LENGUAJE/estilos.css">
+  <style>
+    .lista-checks {
+      display: grid;
+      gap: 8px;
+      margin: 12px 0 16px;
+    }
+    .lista-checks label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0;
+      color: #cdd6f4;
+    }
+    .controles {
+      display: flex;
+      gap: 8px;
+    }
+    [hidden] {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>Asistente de Matrícula DWEC</h1>
+    <p id="mensajeError" class="mensaje" role="status" aria-live="polite"></p>
+
+    <section id="fase1">
+      <h2>Paso 1 — Datos Personales</h2>
+      <div class="campo">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" placeholder="Ej.: Marta Gómez">
+      </div>
+      <div class="campo">
+        <label for="dni">DNI:</label>
+        <input type="text" id="dni" placeholder="Ej.: 12345678A">
+      </div>
+      <button type="button" id="btnSiguiente">Siguiente</button>
+    </section>
+
+    <section id="fase2" hidden>
+      <h2>Paso 2 — Módulos Solicitados</h2>
+      <div class="lista-checks">
+        <label><input type="checkbox" name="modulo" value="DWEC"> DWEC</label>
+        <label><input type="checkbox" name="modulo" value="DWES"> DWES</label>
+        <label><input type="checkbox" name="modulo" value="DIW"> DIW</label>
+        <label><input type="checkbox" name="modulo" value="Despliegue"> Despliegue</label>
+      </div>
+      <div class="controles">
+        <button type="button" id="btnAtras">Atrás</button>
+        <button type="button" id="btnConfirmar">Confirmar Matrícula</button>
+      </div>
+    </section>
+
+    <dl id="resumen" class="resultados" hidden></dl>
+  </main>
+
+  <script src="actividad3.7.6.js"></script>
+</body>
+</html>
