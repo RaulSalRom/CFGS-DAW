@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.4.2 - Lista de tareas con append, prepend y replaceChildren</title>
+  <link rel="stylesheet" href="../../3.1. OBJETOS PREDEFINIDOS DEL LENGUAJE/estilos.css">
+  <style>
+    .controles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>Lista de tareas</h1>
+
+    <ul id="listaTareas">
+      <li>Tarea inicial</li>
+    </ul>
+
+    <div class="campo">
+      <label for="nuevaTarea">Nueva tarea:</label>
+      <input type="text" id="nuevaTarea" placeholder="Escribe una tarea...">
+    </div>
+
+    <div class="controles">
+      <button type="button" id="btnFinal">Añadir al final</button>
+      <button type="button" id="btnPrincipio">Añadir al principio</button>
+      <button type="button" id="btnReiniciar">Reiniciar lista</button>
+    </div>
+  </main>
+
+  <script src="actividad3.4.2.js"></script>
+</body>
+</html>

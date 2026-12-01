@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.3.4 - Ventana principal</title>
+  <link rel="stylesheet" href="../../3.1. OBJETOS PREDEFINIDOS DEL LENGUAJE/estilos.css">
+  <style>
+    .controles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>Control de ventana auxiliar</h1>
+
+    <button type="button" id="btnAbrir">Abrir ventana auxiliar (500×400)</button>
+
+    <div class="controles">
+      <button type="button" id="btnAgrandar">Aumentar (+40×40 px)</button>
+      <button type="button" id="btnBajar">Mover (+30 px abajo)</button>
+      <button type="button" id="btnFoco">Traer al frente (focus)</button>
+      <button type="button" id="btnCerrar">Cerrar ventana</button>
+    </div>
+
+    <p id="estadoVentana" class="mensaje" role="status" aria-live="polite"></p>
+  </main>
+
+  <script src="principal.js"></script>
+</body>
+</html>

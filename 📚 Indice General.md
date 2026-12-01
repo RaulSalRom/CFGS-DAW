@@ -125,6 +125,7 @@
 - [[DWEC-2.8]]
 - [[DWEC-3.1]]
 - [[DWEC-3.1.1]]
+- [[3.2. resolucionActividades|DWEC 3.2 · Resolución de actividades (BOM)]]
 
 ### [[DesarrolloWebEnEntornoServidor|DWES]]
 - [[UT1|UT1 · Arquitecturas de desarrollo web]]

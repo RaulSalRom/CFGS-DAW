@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.3.1 - Manipulación de clases CSS</title>
+  <link rel="stylesheet" href="../../3.1. OBJETOS PREDEFINIDOS DEL LENGUAJE/estilos.css">
+  <style>
+    .caja {
+      width: 200px;
+      height: 100px;
+      border: 3px solid #f38ba8;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+    }
+    .caja-ampliada {
+      width: 300px;
+      height: 250px;
+      border: 3px dashed #a6e3a1;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>Cambio de aspecto con <code>classList</code></h1>
+    <div id="caja" class="caja">Caja de prueba</div>
+    <button type="button" id="btnAmpliar">Ampliar y cambiar borde</button>
+    <button type="button" id="btnRestablecer">Restablecer</button>
+  </main>
+
+  <script src="actividad3.3.1.js"></script>
+</body>
+</html>

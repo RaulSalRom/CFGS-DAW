@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.4.3 - textContent vs innerHTML</title>
+  <link rel="stylesheet" href="../../3.1. OBJETOS PREDEFINIDOS DEL LENGUAJE/estilos.css">
+  <style>
+    .controles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>Comparativa <code>textContent</code> frente a <code>innerHTML</code></h1>
+
+    <div class="campo">
+      <label for="entradaHtml">Texto o marcado HTML:</label>
+      <input type="text" id="entradaHtml" placeholder='<strong>Texto en Negrita</strong> y <span style="color:red;">Color Rojo</span>'>
+    </div>
+
+    <div class="controles">
+      <button type="button" id="btnTexto">Insertar como Texto Seguro</button>
+      <button type="button" id="btnHtml">Insertar como HTML</button>
+    </div>
+
+    <div id="contenedorSalida" class="salida">Aquí aparecerá el resultado.</div>
+  </main>
+
+  <script src="actividad3.4.3.js"></script>
+</body>
+</html>

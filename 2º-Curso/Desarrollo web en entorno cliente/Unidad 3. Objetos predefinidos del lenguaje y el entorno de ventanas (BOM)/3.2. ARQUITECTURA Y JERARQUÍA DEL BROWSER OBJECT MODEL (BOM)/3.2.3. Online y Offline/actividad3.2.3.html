@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.2.3 - Online/Offline</title>
+  <link rel="stylesheet" href="../../3.1. OBJETOS PREDEFINIDOS DEL LENGUAJE/estilos.css">
+  <style>
+    .indicador {
+      padding: 12px 16px;
+      border-radius: 4px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+    .online {
+      background-color: #1e4620;
+      color: #a6e3a1;
+      border: 1px solid #a6e3a1;
+    }
+    .offline {
+      background-color: #4c1d24;
+      color: #f38ba8;
+      border: 1px solid #f38ba8;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+      background: #181825;
+    }
+    th, td {
+      padding: 8px 10px;
+      border: 1px solid #45475a;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>Monitor de conectividad</h1>
+    <div id="indicador" class="indicador" role="status" aria-live="polite"></div>
+
+    <h2>Registro de cortes de red</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Fecha</th>
+          <th>Hora exacta</th>
+        </tr>
+      </thead>
+      <tbody id="tablaCortes"></tbody>
+    </table>
+
+    <button type="button" id="btnSoporte">Ir a soporte de emergencia</button>
+  </main>
+
+  <script src="actividad3.2.3.js"></script>
+</body>
+</html>

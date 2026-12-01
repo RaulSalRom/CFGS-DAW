@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.3.2 - Scroll suave</title>
+  <link rel="stylesheet" href="../../3.1. OBJETOS PREDEFINIDOS DEL LENGUAJE/estilos.css">
+  <style>
+    p {
+      margin-bottom: 120px;
+      line-height: 1.7;
+    }
+    .btn-subir {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main class="panel">
+    <h1>Documento extenso con scroll suave</h1>
+    <p>1. El Browser Object Model (BOM) permite controlar el desplazamiento de la ventana mediante <code>window.scrollTo()</code>.</p>
+    <p>2. Con la opción <code>behavior: 'smooth'</code> el navegador realiza una transición progresiva en lugar de un salto brusco.</p>
+    <p>3. La coordenada <code>top: 0</code> devuelve el viewport a la parte superior del documento.</p>
+    <p>4. Un botón posicionado con <code>position: fixed</code> permanece siempre accesible en la esquina inferior derecha.</p>
+    <p>5. Párrafo de relleno para garantizar que la altura del documento supera con holgura la altura visible del navegador.</p>
+    <p>6. Párrafo de relleno adicional para forzar la barra de desplazamiento vertical en pantallas de alta resolución.</p>
+    <p>7. Párrafo de relleno adicional para comprobar el recorrido completo del desplazamiento suave.</p>
+    <p>8. Final del documento: pulsa «Subir al inicio» para volver arriba.</p>
+  </main>
+
+  <button type="button" id="btnSubir" class="btn-subir">Subir al inicio</button>
+
+  <script src="actividad3.3.2.js"></script>
+</body>
+</html>

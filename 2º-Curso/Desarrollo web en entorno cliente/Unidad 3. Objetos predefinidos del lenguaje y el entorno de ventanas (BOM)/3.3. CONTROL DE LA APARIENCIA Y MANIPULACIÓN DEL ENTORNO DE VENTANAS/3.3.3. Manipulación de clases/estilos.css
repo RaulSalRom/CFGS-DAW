@@ -1,0 +1,57 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 2rem;
+  background-color: #ffffff;
+  color: #11191f;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+body.modo-oscuro {
+  background-color: #11191f;
+  color: #f1f5f9;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+button {
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+}
+
+.caja {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-left: 8px solid gray;
+  transition: all 0.3s ease;
+}
+
+.estado-pendiente {
+  background-color: #fef9c3;
+  border-left-color: #eab308;
+  color: #713f12;
+}
+
+.estado-completado {
+  background-color: #dcfce7;
+  border-left-color: #22c55e;
+  color: #14532d;
+}
+
+.estado-error {
+  background-color: #fee2e2;
+  border-left-color: #ef4444;
+  color: #7f1d1d;
+}
+
+.resaltado {
+  outline: 3px solid #3b82f6;
+  font-weight: bold;
+}
+
+.oculto {
+  display: none;
+}

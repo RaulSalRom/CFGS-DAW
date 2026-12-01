@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3.2.5 - Enrutador SPA de Navegación</title>
+  <link rel="stylesheet" href="../../3.1. OBJETOS PREDEFINIDOS DEL LENGUAJE/estilos.css">
+  <style>
+    nav, .filtros {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .filtros button {
+      background: #a6adc8;
+    }
+    #contenedor-vista {
+      padding: 15px;
+      background: #181825;
+      border-left: 4px solid #89b4fa;
+    }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <h1>Portal DAW — Enrutador SPA</h1>
+
+    <nav aria-label="Navegación principal">
+      <button type="button" id="btn-inicio">Inicio</button>
+      <button type="button" id="btn-modulos">Módulos DAW</button>
+      <button type="button" id="btn-contacto">Contacto</button>
+    </nav>
+
+    <div class="filtros" aria-label="Filtros de módulos">
+      <button type="button" id="btn-filtro-1">Filtrar 1º Curso</button>
+      <button type="button" id="btn-filtro-2">Filtrar 2º Curso</button>
+    </div>
+
+    <main id="contenedor-vista"></main>
+  </div>
+
+  <script src="actividad3.2.5.js"></script>
+</body>
+</html>
