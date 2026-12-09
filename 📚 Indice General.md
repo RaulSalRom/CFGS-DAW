@@ -159,6 +159,7 @@
 ### [[Optativa|Optativa · Gestores de contenido]]
 - [[Optativa-UD1-Teoria|UD1 · Introducción al CMS y CDMON]]
 - [[Optativa-UD2-Teoria|UD2 · El panel de administración]]
+- [[Optativa-UD3-Teoria|UD3 · Creación y gestión de contenidos]]
 
 ### [[ProyectoIntermodular|Proyecto intermodular]]
 

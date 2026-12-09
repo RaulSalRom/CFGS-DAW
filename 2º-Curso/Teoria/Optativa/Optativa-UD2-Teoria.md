@@ -1,6 +1,6 @@
 # Optativa · UD2 — El Panel de Administración de WordPress (Teoría Completa)
 
-> 🏠 [[📚 Indice General]] ▸ [[Optativa|Optativa · Gestores de Contenido]] │ 📄 Fuente: `UD2. El panel de administración.pdf` (Daniel Ocaña Aguilera) │ ⬅️ [[Optativa-UD1-Teoria]]
+> 🏠 [[📚 Indice General]] ▸ [[Optativa|Optativa · Gestores de Contenido]] │ 📄 Fuente: `UD2. El panel de administración.pdf` (Daniel Ocaña Aguilera) │ ⬅️ [[Optativa-UD1-Teoria]] · ➡️ [[Optativa-UD3-Teoria]]
 
 ## Índice
 - [2.1. ¿Qué vamos a aprender?](#21-qué-vamos-a-aprender)
